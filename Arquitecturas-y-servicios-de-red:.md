@@ -1,11 +1,17 @@
-Se utilizo una arquitectura cliente-servidor, donde los dispositivos de Anita funcionan como clientes y los servidores de Netflix y Dinsey plux como servidores de contenido. 
+### Se utilizo una arquitectura cliente-servidor, donde los dispositivos de Anita funcionan como clientes y los servidores de Netflix y Dinsey plux como servidores de contenido.  
 
 
-Las arquitecturas que usamos se encuentran el ISP (Internet Service Provider) que en este ejemplo es Claro. 
+La solución incorporo los siguientes servicios: 
 
+* Servicio de Internet: Proporcionado por el ISP. 
 
+* Streaming de video: Acceso a plataformas como Netflix y Disnsey+ 
 
-Los servidores que se encuentran dentro de las oficinas de claro son: 
+* DHCP: Para asignación automática de las direcciones IP. 
+
+* DNS: Para la resolución de nombres de dominio. 
+
+# Las arquitecturas que usamos se encuentran el ISP (Internet Service Provider) que en este ejemplo es Claro. Los servidores que se encuentran dentro de las oficinas son: 
 
 ## Servidor DCHP (Protocolo de configuración dinámica de host): 
 
@@ -20,15 +26,3 @@ Este servidor hace que se le asigne a un Dominio una dirección IP, entonces bá
 ## Servidor HTTP/Web (Protocolo de Transferencia de Hipertexto): 
 
 El servidor HTTP, tiene la información almacenada de por ejemplo Netflix, aquí guarda la estructura de la pagina (Colores, títulos, imágenes...), y esta configurado de tal manera que cuando recibe solicitudes devuelve esa configuración al origen de la solicitud.
-
-
-
-Servicios de red: La solución incorporo los siguientes servicios: 
-
-Servicio de Internet: Proporcionado por el ISP. 
-
-Streaming de video: Acceso a plataformas como Netflix y Disnsey+ 
-
-DHCP: Para asignación automática de las direcciones IP. 
-
-DNS: Para la resolución de nombres de dominio. 
